@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+pymongo
+bcrypt
+google-generativeai
+PyPDF2
+scikit-learn
